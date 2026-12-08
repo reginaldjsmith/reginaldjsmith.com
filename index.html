@@ -32,7 +32,7 @@ p{margin:0}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 max(5vw,20px)}
 .head{max-width:640px;margin-bottom:clamp(40px,5vw,60px)}
 .head p{margin-top:16px;font-size:clamp(17px,1.5vw,19px)}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,box-shadow .2s}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;transition:background .2s,box-shadow .2s}
 .btn-primary{background:var(--ink);color:#fff}.btn-primary:hover{background:var(--cobalt)}
 .btn-ghost{color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);background:rgba(255,255,255,.7)}.btn-ghost:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
 a:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
@@ -64,7 +64,6 @@ section{padding:clamp(80px,10vw,128px) 0}
       <a href="#speaking">Speaking</a>
       <a href="#published">Published</a>
       <a href="#contact">Contact</a>
-      <a href="#experience">Experience</a>
       <a class="btn btn-primary" href="https://www.linkedin.com/in/reginaldjsmith/" target="_blank" rel="noopener">Connect</a>
     </nav>
   </div>
@@ -367,68 +366,9 @@ section{padding:clamp(80px,10vw,128px) 0}
 </section>
 
 <style>
-.inquire{background:#fff}
-.inq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
-.inq-grid h2{margin-bottom:16px}
-.inq-grid .intro p{font-size:clamp(17px,1.5vw,19px);max-width:36ch}
-.steps3{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:14px}
-.steps3 li{display:flex;gap:14px;align-items:center;font-size:16px;color:var(--ink);font-weight:500}
-.steps3 i{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--bgc)}
-form.card{background:var(--soft);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.field-row{display:flex;flex-direction:column;gap:6px}
-.field-row.full{grid-column:1/-1}
-.field-row label{font-size:14px;font-weight:600;color:var(--ink)}
-.field-row label span{font-weight:400;color:var(--muted)}
-.field-row input,.field-row select,.field-row textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%;transition:border-color .15s,box-shadow .15s}
-.field-row textarea{min-height:130px;resize:vertical}
-.field-row input:focus,.field-row select:focus,.field-row textarea:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(40,72,216,.15)}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.form-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
-.form-foot button{font:inherit;border:0;cursor:pointer}
-.form-foot button:disabled{opacity:.6;cursor:progress}
-.form-foot button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
-.status{font-size:15px;font-weight:500}
-.status.ok{color:#0B7A60}.status.err{color:#B42318}
-@media(max-width:860px){.inq-grid{grid-template-columns:1fr}}
-@media(max-width:560px){form.card{grid-template-columns:1fr}}
-</style>
-<section class="inquire" id="contact">
-  <div class="wrap inq-grid">
-    <div class="intro">
-      <h2>Invite me to speak.</h2>
-      <p>Planning a conference, leadership retreat, faculty development day, or team workshop? Send a few details and I'll follow up.</p>
-      <ul class="steps3">
-        <li style="--bgc:#EEF2FF"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2848D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11"/></svg></i>Keynotes and conference sessions</li>
-        <li style="--bgc:#E3F6F5"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0FA3A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></i>Hands-on workshops</li>
-        <li style="--bgc:#FDF2DC"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C98A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="9" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M2.5 18c0-2.2 1.6-4 3.5-4M21.5 18c0-2.2-1.6-4-3.5-4"/></svg></i>Panels and virtual events</li>
-      </ul>
-    </div>
-    <form class="card" id="inquiry" novalidate>
-      <input type="hidden" name="access_key" value="a41b33b6-84e0-4fc4-8bb4-e9cebcf69a0b">
-      <input type="hidden" name="subject" value="New speaking inquiry from reginaldjsmith.com">
-      <input type="hidden" name="from_name" value="reginaldjsmith.com">
-      <div class="hp" aria-hidden="true"><label for="botcheck">Leave this empty</label><input type="checkbox" name="botcheck" id="botcheck" tabindex="-1"></div>
-      <div class="field-row"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
-      <div class="field-row"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-      <div class="field-row"><label for="f-org">Organization</label><input id="f-org" name="organization" autocomplete="organization"></div>
-      <div class="field-row"><label for="f-type">Type of engagement</label>
-        <select id="f-type" name="engagement">
-          <option>Keynote</option><option>Conference session</option><option>Workshop</option><option>Panel</option><option>Virtual presentation</option><option>Other</option>
-        </select>
-      </div>
-      <div class="field-row full"><label for="f-date">Event date <span>(if known)</span></label><input id="f-date" name="event_date" placeholder="e.g. April 2027"></div>
-      <div class="field-row full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Tell me about your audience, topic, and format." required></textarea></div>
-      <div class="form-foot">
-        <button class="btn btn-primary" type="submit" id="f-send">Send message</button>
-        <p class="status" id="f-status" role="status" aria-live="polite"></p>
-      </div>
-    </form>
-  </div>
-</section>
-
-<style>
-.pub-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:center}
-.journal{position:relative;max-width:360px;justify-self:center;width:100%}
+.pub{padding:clamp(56px,6vw,80px) 0}
+.pub-grid{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center;max-width:980px}
+.journal{position:relative;width:clamp(180px,20vw,240px)}
 .journal svg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(10,37,64,.22))}
 .pub-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:18px}
 .pub-meta .mode{font-size:13px;font-weight:600;color:var(--cobalt);background:#EEF2FF;padding:4px 10px;border-radius:999px}
@@ -436,7 +376,9 @@ form.card{background:var(--soft);border-radius:20px;padding:clamp(22px,3vw,36px)
 .pub h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em;margin-bottom:16px}
 .pub .src{font-weight:600;color:var(--ink);font-size:16px;margin-bottom:10px}
 .pub p.d{font-size:17px;max-width:52ch}
-@media(max-width:860px){.pub-grid{grid-template-columns:1fr}.journal{max-width:260px}}
+@media(max-width:700px){.pub-grid{grid-template-columns:1fr}.journal{width:180px}}
+.pub-cta{margin-top:24px}
+.pub-cta svg{margin-left:2px}
 </style>
 <section class="pub" id="published">
   <div class="wrap pub-grid">
@@ -461,45 +403,68 @@ form.card{background:var(--soft);border-radius:20px;padding:clamp(22px,3vw,36px)
       <h3>AIM Higher with AI POWER: Intentional Frameworks for Integrating AI in Postsecondary Teaching and Learning</h3>
       <div class="src">The Community College Enterprise: A Journal of Research &amp; Practice</div>
       <p class="d">Practical, intentional approaches to integrating AI into teaching and learning, contributing to the broader conversation on AI in higher education.</p>
+      <a class="btn btn-primary pub-cta" href="https://research.ebsco.com/plink/6c95ea89-018e-3261-81d4-249b40d30e2a" target="_blank" rel="noopener">Read the article <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h7v7M12 2L2 12"/></svg></a>
     </div>
   </div>
 </section>
 
 <style>
-.track{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));position:relative}
-.track::before{content:"";position:absolute;left:0;right:0;top:11px;height:3px;border-radius:2px;background:linear-gradient(90deg,var(--gold),var(--teal),var(--cobalt))}
-.step{position:relative;padding:44px 24px 0 0}
-.step::before{content:"";position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--c)}
-.step.now::before{background:var(--c);box-shadow:0 0 0 6px rgba(40,72,216,.15)}
-.step .org{font-size:14px;font-weight:600;color:var(--c);margin-bottom:6px}
-.step h3{font-size:clamp(18px,1.8vw,22px)}
-.edu{margin-top:clamp(48px,6vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.edu>div{display:flex;gap:16px;align-items:center;padding:20px 22px;border-radius:var(--r);background:var(--soft)}
-.edu svg{flex:none}
-.edu strong{display:block;color:var(--ink);font-size:16px}
-.edu span{font-size:14px;color:var(--muted)}
-@media(max-width:760px){.track{grid-template-columns:1fr;gap:32px}.track::before{left:11px;right:auto;top:0;bottom:0;width:3px;height:auto;background:linear-gradient(180deg,var(--gold),var(--teal),var(--cobalt))}.step{padding:0 0 0 48px}.edu{grid-template-columns:1fr}}
+.inquire{background:var(--soft)}
+.inq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,88px);align-items:start}
+.inq-grid h2{margin-bottom:16px}
+.inq-grid .intro p{font-size:clamp(17px,1.5vw,19px);max-width:36ch}
+.steps3{list-style:none;margin:32px 0 0;padding:0;display:grid;gap:14px}
+.steps3 li{display:flex;gap:14px;align-items:center;font-size:16px;color:var(--ink);font-weight:500}
+.steps3 i{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--bgc)}
+form.card{background:#fff;box-shadow:0 1px 2px rgba(10,37,64,.05),inset 0 0 0 1px var(--line);border-radius:20px;padding:clamp(22px,3vw,36px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.field-row{display:flex;flex-direction:column;gap:6px}
+.field-row.full{grid-column:1/-1}
+.field-row label{font-size:14px;font-weight:600;color:var(--ink)}
+.field-row label span{font-weight:400;color:var(--muted)}
+.field-row input,.field-row select,.field-row textarea{font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;width:100%;transition:border-color .15s,box-shadow .15s}
+.field-row textarea{min-height:130px;resize:vertical}
+.field-row input:focus,.field-row select:focus,.field-row textarea:focus{outline:none;border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(40,72,216,.15)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}
+.form-foot button{font:inherit;border:0;cursor:pointer}
+.form-foot button:disabled{opacity:.6;cursor:progress}
+.form-foot button:focus-visible{outline:3px solid var(--sky);outline-offset:3px}
+.status{font-size:15px;font-weight:500}
+.status.ok{color:#0B7A60}.status.err{color:#B42318}
+@media(max-width:860px){.inq-grid{grid-template-columns:1fr}}
+@media(max-width:560px){form.card{grid-template-columns:1fr}}
 </style>
-<section id="experience">
-  <div class="wrap">
-    <div class="head">
-      <h2>From the classroom to college-wide AI strategy.</h2>
+<section class="inquire" id="contact">
+  <div class="wrap inq-grid">
+    <div class="intro">
+      <h2>Invite me to speak.</h2>
+      <p>Planning a conference, leadership retreat, faculty development day, or team workshop? Send a few details and I'll follow up.</p>
+      <ul class="steps3">
+        <li style="--bgc:#EEF2FF"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2848D8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></i>Keynotes and conference sessions</li>
+        <li style="--bgc:#E3F6F5"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0FA3A0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg></i>Hands-on workshops</li>
+        <li style="--bgc:#FDF2DC"><i><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#C98A16" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></i>Panels and virtual events</li>
+      </ul>
     </div>
-    <ol class="track">
-      <li class="step" style="--c:var(--amber)"><div class="org">Tomahawk School District</div><h3>Social Studies Teacher</h3></li>
-      <li class="step" style="--c:var(--teal)"><div class="org">Wausau School District</div><h3>Instructional Technology Integration Specialist</h3></li>
-      <li class="step now" style="--c:var(--cobalt)"><div class="org">Northcentral Technical College</div><h3>AI Project Manager</h3></li>
-    </ol>
-    <div class="edu">
-      <div>
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#EEF2FF"/><path d="M8 17l12-6 12 6-12 6z" fill="none" stroke="#2848D8" stroke-width="2" stroke-linejoin="round"/><path d="M13 20v5c0 2 3 3.5 7 3.5s7-1.5 7-3.5v-5" fill="none" stroke="#2848D8" stroke-width="2"/></svg>
-        <div><strong>Master's in Educational Technology</strong><span>Marian University, 4.0 GPA</span></div>
+    <form class="card" id="inquiry" novalidate>
+      <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+      <input type="hidden" name="subject" value="New speaking inquiry from reginaldjsmith.com">
+      <input type="hidden" name="from_name" value="reginaldjsmith.com">
+      <div class="hp" aria-hidden="true"><label for="botcheck">Leave this empty</label><input type="checkbox" name="botcheck" id="botcheck" tabindex="-1"></div>
+      <div class="field-row"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+      <div class="field-row"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      <div class="field-row"><label for="f-org">Organization</label><input id="f-org" name="organization" autocomplete="organization"></div>
+      <div class="field-row"><label for="f-type">Type of engagement</label>
+        <select id="f-type" name="engagement">
+          <option>Keynote</option><option>Conference session</option><option>Workshop</option><option>Panel</option><option>Virtual presentation</option><option>Other</option>
+        </select>
       </div>
-      <div>
-        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#E3F6F5"/><path d="M8 17l12-6 12 6-12 6z" fill="none" stroke="#0FA3A0" stroke-width="2" stroke-linejoin="round"/><path d="M13 20v5c0 2 3 3.5 7 3.5s7-1.5 7-3.5v-5" fill="none" stroke="#0FA3A0" stroke-width="2"/></svg>
-        <div><strong>B.A., Broadfield Social Science</strong><span>University of Wisconsin-Stevens Point</span></div>
+      <div class="field-row full"><label for="f-date">Event date <span>(if known)</span></label><input id="f-date" name="event_date" placeholder="e.g. April 2027"></div>
+      <div class="field-row full"><label for="f-msg">Message</label><textarea id="f-msg" name="message" placeholder="Tell me about your audience, topic, and format." required></textarea></div>
+      <div class="form-foot">
+        <button class="btn btn-primary" type="submit" id="f-send">Send message</button>
+        <p class="status" id="f-status" role="status" aria-live="polite"></p>
       </div>
-    </div>
+    </form>
   </div>
 </section>
 
@@ -513,7 +478,10 @@ form.card{background:var(--soft);border-radius:20px;padding:clamp(22px,3vw,36px)
 .close .cta{justify-content:center}
 .close .btn-primary{background:#fff;color:var(--ink)}.close .btn-primary:hover{background:var(--sky)}
 footer{padding:28px 0;font-size:14px;color:var(--muted)}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer{padding:32px 0 40px}
+footer .wrap{display:flex;flex-direction:column;gap:10px}
+footer .ai{display:flex;gap:12px;align-items:flex-start;max-width:760px;font-size:13px;line-height:1.55;color:var(--muted)}
+footer .ai svg{flex:none;margin-top:2px}
 footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)}
 </style>
 <section class="close" id="connect">
@@ -526,6 +494,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
 </section>
 <footer>
   <div class="wrap">
+    <p class="ai"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.2 5.8L20 11l-5.8 2.2L12 19l-2.2-5.8L4 11l5.8-2.2z" fill="#7CCCF4"/></svg><span>The content on this website was created in collaboration between humans and generative AI technologies. All content underwent review by human editors to validate information, ensure appropriateness for the context, and avoid potential biases.</span></p>
     <span>&copy; <span id="yr">2026</span> Reginald J. Smith</span>
   </div>
 </footer>
