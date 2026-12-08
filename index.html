@@ -67,6 +67,7 @@ section{padding:clamp(80px,10vw,128px) 0}
     <nav class="links" aria-label="Primary">
       <a href="#work">Work</a>
       <a href="#approach">Approach</a>
+      <a href="#leadership">Leadership</a>
       <a href="#speaking">Speaking</a>
       <a href="#published">Published</a>
       <a href="#contact">Contact</a>
@@ -252,36 +253,67 @@ section{padding:clamp(80px,10vw,128px) 0}
 </section>
 
 <style>
-.bridge-sec{background:#fff}
-.bridge{position:relative;height:440px;max-width:960px;margin:0 auto}
+.lead-sec{background:#fff}
+.bridge{position:relative;height:540px;max-width:1040px;margin:0 auto}
 .bridge svg.lines{position:absolute;inset:0;width:100%;height:100%}
-.hub{position:absolute;left:50%;top:50%;translate:-50% -50%;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#3B5CF0,var(--ink) 75%);color:#fff;display:grid;place-items:center;text-align:center;font-weight:600;font-size:17px;line-height:1.25;box-shadow:0 0 0 12px rgba(40,72,216,.08),0 0 0 26px rgba(40,72,216,.05),0 24px 48px -16px rgba(10,37,64,.5)}
+.hub{position:absolute;left:50%;top:50%;translate:-50% -50%;width:176px;height:176px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#3B5CF0,var(--ink) 75%);color:#fff;display:grid;place-items:center;text-align:center;font-weight:600;font-size:18px;line-height:1.25;padding:20px;box-shadow:0 0 0 14px rgba(40,72,216,.08),0 0 0 30px rgba(40,72,216,.05),0 24px 48px -16px rgba(10,37,64,.5)}
 .node{position:absolute;translate:-50% -50%;background:#fff;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;color:var(--ink);white-space:nowrap;box-shadow:0 10px 30px -10px rgba(10,37,64,.25),inset 0 0 0 1px var(--line);display:flex;align-items:center;gap:10px}
 .node i{width:10px;height:10px;border-radius:50%;background:var(--c)}
-@media(max-width:760px){.bridge{height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.bridge svg.lines{display:none}.hub{position:relative;left:auto;top:auto;translate:none;width:100%;height:auto;border-radius:var(--r);padding:20px;margin-bottom:10px;box-shadow:none}.node{position:relative;translate:none;left:auto!important;top:auto!important}}
+.how{margin-top:clamp(56px,7vw,88px)}
+.how h3.t{text-align:center;font-size:clamp(20px,2vw,24px);margin-bottom:clamp(28px,4vw,40px)}
+.steps4{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.steps4::before{content:"";position:absolute;left:12%;right:12%;top:52px;height:2px;background:linear-gradient(90deg,#2848D8,#2A93C9,#0FA3A0,#C98A16);opacity:.35}
+.lead-step{position:relative;background:var(--soft);border-radius:var(--r);padding:28px 24px;text-align:center}
+.lead-step i{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;margin:0 auto 16px;background:var(--bgc);box-shadow:0 0 0 6px var(--soft)}
+.lead-step h3{font-size:19px;margin-bottom:8px;color:var(--c)}
+.lead-step p{font-size:15.5px}
+.philosophy{margin:clamp(56px,7vw,88px) auto 0;max-width:940px;position:relative;overflow:hidden;border-radius:24px;background:var(--ink);padding:clamp(36px,6vw,64px) clamp(24px,6vw,72px);text-align:center}
+.philosophy::before{content:"";position:absolute;width:70%;height:160%;left:-20%;top:-30%;background:radial-gradient(closest-side,rgba(40,72,216,.55),transparent)}
+.philosophy::after{content:"";position:absolute;width:60%;height:140%;right:-20%;bottom:-60%;background:radial-gradient(closest-side,rgba(15,163,160,.45),transparent)}
+.philosophy blockquote{position:relative;z-index:1;margin:0}
+.philosophy svg{display:block;margin:0 auto 18px}
+.philosophy p{color:#fff;font-size:clamp(22px,2.8vw,32px);line-height:1.3;font-weight:500;letter-spacing:-.015em;text-wrap:balance}
+.philosophy figcaption{position:relative;z-index:1;margin-top:20px;color:var(--sky);font-size:15px;font-weight:600}
+@media(max-width:960px){.steps4{grid-template-columns:repeat(2,minmax(0,1fr))}.steps4::before{display:none}}
+@media(max-width:900px){.bridge{height:auto;display:flex;flex-wrap:wrap;justify-content:center;gap:10px}.bridge svg.lines{display:none}.hub{position:relative;left:auto;top:auto;translate:none;width:100%;height:auto;border-radius:var(--r);padding:22px;margin-bottom:10px;box-shadow:none}.node{position:relative;translate:none;left:auto!important;top:auto!important}}
+@media(max-width:520px){.steps4{grid-template-columns:1fr}}
 </style>
-<section class="bridge-sec">
+<section class="lead-sec" id="leadership">
   <div class="wrap">
-    <div class="head" style="margin-inline:auto;text-align:center">
+    <div class="head" style="margin-inline:auto;text-align:center;max-width:720px">
       <h2>Leading through influence.</h2>
-      <p>I connect people across the institution and the region around shared AI goals.</p>
+      <p>I bring together leaders, educators, technology professionals, and industry partners to align priorities, build AI capability, and advance purposeful implementation.</p>
     </div>
     <div class="bridge">
       <svg class="lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
-        <g fill="none" stroke="#C9D4E3" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-dasharray="5 6">
-          <path d="M50 50L18 14" vector-effect="non-scaling-stroke"/><path d="M50 50L82 14" vector-effect="non-scaling-stroke"/>
-          <path d="M50 50L8 50" vector-effect="non-scaling-stroke"/><path d="M50 50L92 50" vector-effect="non-scaling-stroke"/>
-          <path d="M50 50L18 86" vector-effect="non-scaling-stroke"/><path d="M50 50L82 86" vector-effect="non-scaling-stroke"/>
-        </g>
+        <g fill="none" stroke="#C9D4E3" stroke-width="1.5" stroke-dasharray="5 6"><path d="M50 50L50 7" vector-effect="non-scaling-stroke"/><path d="M50 50L82 21" vector-effect="non-scaling-stroke"/><path d="M50 50L88 50" vector-effect="non-scaling-stroke"/><path d="M50 50L82 79" vector-effect="non-scaling-stroke"/><path d="M50 50L50 93" vector-effect="non-scaling-stroke"/><path d="M50 50L18 79" vector-effect="non-scaling-stroke"/><path d="M50 50L12 50" vector-effect="non-scaling-stroke"/><path d="M50 50L18 21" vector-effect="non-scaling-stroke"/></g>
       </svg>
-      <div class="hub">Shared AI<br>goals</div>
-      <div class="node" style="left:18%;top:14%;--c:var(--cobalt)"><i></i>Executive leadership</div>
-      <div class="node" style="left:82%;top:14%;--c:#2A93C9"><i></i>Faculty and students</div>
-      <div class="node" style="left:10%;top:50%;--c:var(--teal)"><i></i>Operations teams</div>
-      <div class="node" style="left:90%;top:50%;--c:#5BAA6E"><i></i>Technology</div>
-      <div class="node" style="left:18%;top:86%;--c:var(--gold)"><i></i>Employers</div>
-      <div class="node" style="left:82%;top:86%;--c:#8F7CF7"><i></i>Community partners</div>
+      <div class="hub">Sustainable AI Capability</div>
+      <div class="node" style="left:50%;top:7%;--c:var(--cobalt)"><i></i>Executive Leadership</div>
+      <div class="node" style="left:82%;top:21%;--c:#2F73D9"><i></i>Academic Leadership</div>
+      <div class="node" style="left:88%;top:50%;--c:#2A93C9"><i></i>Faculty &amp; Educators</div>
+      <div class="node" style="left:82%;top:79%;--c:var(--teal)"><i></i>Students &amp; Learners</div>
+      <div class="node" style="left:50%;top:93%;--c:#5BAA6E"><i></i>Community &amp; Regional Partners</div>
+      <div class="node" style="left:18%;top:79%;--c:var(--gold)"><i></i>Business &amp; Industry</div>
+      <div class="node" style="left:12%;top:50%;--c:#E07A5F"><i></i>IT &amp; Technology</div>
+      <div class="node" style="left:18%;top:21%;--c:#8F7CF7"><i></i>Business &amp; Operations</div>
     </div>
+    <div class="how">
+      <h3 class="t">Connecting people, aligning priorities, and building AI capability.</h3>
+      <ol class="steps4">
+      <li class="lead-step" style="--c:#2848D8;--bgc:#EEF2FF"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2848D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.6 10.7l6.8-3.4M8.6 13.3l6.8 3.4"/></svg></i><h3>Connect</h3><p>Bring together diverse stakeholders and perspectives.</p></li>
+      <li class="lead-step" style="--c:#2A93C9;--bgc:#E6F3FB"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2A93C9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></i><h3>Align</h3><p>Connect AI opportunities with strategic priorities.</p></li>
+      <li class="lead-step" style="--c:#0FA3A0;--bgc:#E3F6F5"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0FA3A0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/><circle cx="12" cy="12" r="4"/></svg></i><h3>Enable</h3><p>Develop the knowledge, frameworks, and capabilities for implementation.</p></li>
+      <li class="lead-step" style="--c:#C98A16;--bgc:#FDF2DC"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C98A16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></i><h3>Advance</h3><p>Move ideas toward responsible, measurable, and sustainable implementation.</p></li>
+      </ol>
+    </div>
+    <figure class="philosophy">
+      <blockquote>
+        <svg width="40" height="30" viewBox="0 0 40 30" aria-hidden="true"><path d="M0 30V17C0 7.6 5.2 1.9 15.5 0l1.8 4.3C11.6 6 8.7 9.2 8.3 13.8H16V30zm22.7 0V17c0-9.4 5.2-15.1 15.5-17L40 4.3c-5.7 1.7-8.6 4.9-9 9.5h7.7V30z" fill="#7CCCF4"/></svg>
+        <p>Leadership is not about owning every initiative. It is about creating the conditions for others to succeed.</p>
+      </blockquote>
+      <figcaption>My leadership philosophy</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -316,13 +348,13 @@ section{padding:clamp(80px,10vw,128px) 0}
     </div>
     <div class="tiles">
       <article class="tile" style="--c:var(--cobalt);--bgc:#EEF2FF">
-        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2848D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></div><span class="mode">National audience</span></div>
+        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2848D8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2M12 19v3M8 22h8"/></svg></div><span class="mode">Conference session</span></div>
         <div class="ev">Cengage</div>
         <h3>Strategic AI Use Cases in Higher Education</h3>
         <div class="when">March 2025</div>
       </article>
       <article class="tile dark" style="--c:var(--sky)">
-        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCCF4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><span class="mode">Conference session</span></div>
+        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCCF4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20M3 3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3M12 15v3M8 21l4-3 4 3"/><path d="M7 11l3-3 2 2 4-4"/></svg></div><span class="mode">National audience</span></div>
         <div class="ev">EDUCAUSE Annual Conference 2025</div>
         <h3>AIM Higher with AI POWER: Frameworks for Intentional AI Integration in Teaching and Learning</h3>
         <div class="when">October 2025</div>
@@ -334,13 +366,13 @@ section{padding:clamp(80px,10vw,128px) 0}
         <div class="when">May 2026</div>
       </article>
       <article class="tile" style="--c:var(--amber);--bgc:#FDF2DC">
-        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C98A16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M17 11l2 2 3-3"/></svg></div><span class="mode">In person</span></div>
+        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#C98A16" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M17 11l2 2 3-3"/></svg></div><span class="mode">In-person</span></div>
         <div class="ev">Central Wisconsin SHRM</div>
         <h3>AI in HR: From Understanding to Responsible Action</h3>
         <div class="when">September 2026</div>
       </article>
       <article class="tile dark" style="--c:var(--sky)">
-        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCCF4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11M9 21v-6h6v6"/></svg></div><span class="mode">Conference session</span></div>
+        <div class="top"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#7CCCF4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h20M3 3v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V3M12 15v3M8 21l4-3 4 3"/><path d="M7 11l3-3 2 2 4-4"/></svg></div><span class="mode">National audience</span></div>
         <div class="ev">EDUCAUSE Annual Conference 2026</div>
         <h3>Prove It. Show It. A Framework for Validating Learning and Making AI Use Transparent</h3>
         <div class="when">September 2026</div>
@@ -518,7 +550,7 @@ footer a{color:var(--muted);text-decoration:none}footer a:hover{color:var(--ink)
   window.addEventListener('scroll', onScroll, { passive: true });
   document.getElementById('yr').textContent = new Date().getFullYear();
 
-  const groups = [['.head',0],['.talks-head',0],['.wc',.12],['.shift > *',.15],['.hub',0],['.node',.08],['.tile',.08],['.journal',0],['.pub-grid > div:last-child',.12],['.inq-grid .intro',0],['form.card',.12],['.close .inner',0]];
+  const groups = [['.head',0],['.talks-head',0],['.wc',.12],['.shift > *',.15],['.hub',0],['.node',.08],['.tile',.08],['.lead-step',.1],['.how h3.t',0],['.philosophy',0],['.journal',0],['.pub-grid > div:last-child',.12],['.inq-grid .intro',0],['form.card',.12],['.close .inner',0]];
   const items = [];
   groups.forEach(([sel, step]) => {
     document.querySelectorAll(sel).forEach(el => {
